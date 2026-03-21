@@ -1,0 +1,5 @@
+,ROC-AUC,PR-AUC,Macro F1,F1 (Redacted),Precision (Redacted),Recall (Redacted),Accuracy
+Logistic Regression,0.9672,0.9256,0.8941,0.8555,0.7989,0.9207,0.9081
+Random Forest,0.9852,0.9691,0.9344,0.9091,0.8757,0.9451,0.9441
+XGBoost,0.9906,0.9801,0.9456,0.9242,0.9014,0.9482,0.9541
+Stacking Ensemble,0.9402,0.9084,0.9113,0.8709,0.9529,0.8018,0.9297
